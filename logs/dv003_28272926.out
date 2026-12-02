@@ -1,0 +1,234 @@
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.1.bcf 87ad9e641c6215a734bec58bc55106a477651fc5683ffaf9f6a6c73b143ee296
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr1,length=248956422,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.1.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.2.bcf ae5a91556756cc467de2e112a5446ad35656f3b331bcbe25751cd14eb80986c6
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr2,length=242193529,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.2.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.3.bcf ce2941a19fbaab3f4a9858a0b22b7481b0a4ff1ace9069357a4f89d5d5303eea
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr3,length=198295559,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.3.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.4.bcf 9c290aace5a2a7582561f45ab3e6712cefaeb8e555eaae2df0c3699f2431844a
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr4,length=190214555,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.4.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.5.bcf b8dd8ac768d9e1f8758b0b40439b72e93b1105e1d2cd0741c4f59c71e7d495e9
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr5,length=181538259,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.5.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.6.bcf 9780301cc90ef65036e5969ad1976915aa06922fd433032d491309b39ecd163a
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr6,length=170805979,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.6.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.7.bcf 1fad31548086deab8755bff7971bf6ecce6f4eb577b7a2e150a07b25f6d721f0
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr7,length=159345973,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.7.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.8.bcf dd0f2c6d8cf540d8a2dae77c82be2438bd5641f0bb7525190e989e4d3550f8ae
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr8,length=145138636,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.8.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.9.bcf 070767de84051747cbbfc5e120d417be9e6ef14ea5ad3737af384f9a8ae7058b
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr9,length=138394717,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.9.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.10.bcf 0def4f52ea413e6ebec9e4b0ac857e925da9ef2e148ae923262fc69c240a4fe8
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr10,length=133797422,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.10.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.11.bcf 346a6785b97ffd28c088fa26153368ed5465b8776c89e6afebc4197c7487abf8
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr11,length=135086622,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.11.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.12.bcf f7f3252ec6d5c981ba8e60c32020a9832c827e52b30df7845a37cfc2cbf928d3
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr12,length=133275309,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.12.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.13.bcf b313f760083ffa3d6f17754fad4146b6eb14e2a251745659e3b54bc47a876e8f
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr13,length=114364328,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.13.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.14.bcf 82f41d834957f98e443c2fbdbaee1370fdaa652308c9f9e481e79976b188da07
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr14,length=107043718,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.14.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.15.bcf f6d13a5457ce8f7e1b48c5e315813dbd759756f7925552a0c1cc0d7c5766be05
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr15,length=101991189,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.15.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.16.bcf df380b1bd142ce2cb33d7f8e4f6a1338d493a96402ca6a5872b40c7157ead871
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr16,length=90338345,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.16.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.17.bcf c7f32fbfc5427f8403674e19a8db331597b8e5969de8b195a63a14aba57add31
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr17,length=83257441,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.17.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.18.bcf 4bbaf1b9318908c3dad368816bad2fdec7a8d934bfa6a963f12a66b3e0f856de
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr18,length=80373285,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.18.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.19.bcf 24ea6440390f7bc61fa8bea1c1e99eab630e2f67b3ac2fc6087c1ae12b18e52c
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr19,length=58617616,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.19.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.20.bcf 95fc1aad9f9eaa52b5e414609df196aca8d017aa8bb32f650702a975b9a8db39
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr20,length=64444167,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.20.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_chr21/individuals_highcov.21.bcf 6163756f4021d4814f423ea7e30eaee4d0d63fc0e57635b3706831467a6e5c0c
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr21,length=46709983,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.21.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+Audit FASTA /project/6033734/hominid_methyl_evolution/phase2_homo/data/reference/hg38_chr21.fa.gz c979ca1e5065c2521a50773473e0d0cc018fd6f3e9bb3aa90493fe7b45d57d1b
+RECORDS shared REF 21 {'records': 3049441, 'out_of_order': 0, 'duplicate_positions': 0, 'ref_mismatches': 0} mismatch_rate 0.0
+PAIR 21 reference_CpGs 462299 {'record_positions': 273527, 'both_records': 79331} one_or_both_absent 382968
+SAMPLE 21 AltaiNeandertal {'called': 273412, 'heterozygous': 690, 'hom_ref': 267211, 'explicit_missing': 115} CpG_base_denominator 924598 called_fraction 0.2957090540970238
+SAMPLE 21 Vindija33.19 {'called': 273322, 'heterozygous': 924, 'hom_ref': 267011, 'explicit_missing': 205} CpG_base_denominator 924598 called_fraction 0.29561171449646223
+SAMPLE 21 Denisova {'called': 273281, 'heterozygous': 982, 'hom_ref': 266714, 'explicit_missing': 246} CpG_base_denominator 924598 called_fraction 0.2955673709006509
+SAMPLE 21 Chagyrskaya-Phalanx {'called': 273293, 'heterozygous': 606, 'hom_ref': 267142, 'explicit_missing': 234} CpG_base_denominator 924598 called_fraction 0.2955803495140591
+BCF /project/6033734/hominid_methyl_evolution/phase2_homo/data/archaic_genomewide/individuals_highcov.22.bcf 7ce1662bdb3f6885f83ae825d40072efacd749f8a230ddd36e30c225f3f3d506
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype calls or randomly sampled reads (for low-coverage archaics)">
+##contig=<ID=chr22,length=50818468,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/
+##liftOverChainFile=/global/scratch2/pl1data/moorjani/DATASETS/resources/liftover.chainfiles/hg19ToHg38.over.chain
+##originalFile=helperfiles/archaic_variants/hg19/individuals_highcov.22.vcf
+##targetRefGenome=/global/scratch2/pl1data/moorjani/DATASETS/resources/hg38/fasta/hg38.fa
+##liftOverDate=May26,2022
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	AltaiNeandertal	Vindija33.19	Denisova	Chagyrskaya-Phalanx
+Audit FASTA data_raw/hg38_chr22.fa.gz 05f9d97d6fbfd08a44ca45b50837ca2ae9c471f35ba79dffec04d2cb5eaaf695
+RECORDS shared REF 22 {'records': 2896899, 'out_of_order': 0, 'duplicate_positions': 0, 'ref_mismatches': 0} mismatch_rate 0.0
+PAIR 22 reference_CpGs 634646 {'record_positions': 353340, 'both_records': 96631} one_or_both_absent 538015
+SAMPLE 22 AltaiNeandertal {'called': 353226, 'heterozygous': 955, 'hom_ref': 346604, 'explicit_missing': 114} CpG_base_denominator 1269292 called_fraction 0.2782858475433549
+SAMPLE 22 Vindija33.19 {'called': 353109, 'heterozygous': 925, 'hom_ref': 346382, 'explicit_missing': 231} CpG_base_denominator 1269292 called_fraction 0.2781936701720329
+SAMPLE 22 Denisova {'called': 352981, 'heterozygous': 1412, 'hom_ref': 345650, 'explicit_missing': 359} CpG_base_denominator 1269292 called_fraction 0.27809282655212514
+SAMPLE 22 Chagyrskaya-Phalanx {'called': 353208, 'heterozygous': 630, 'hom_ref': 346666, 'explicit_missing': 132} CpG_base_denominator 1269292 called_fraction 0.27827166640930534

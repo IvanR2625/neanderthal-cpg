@@ -1,0 +1,40 @@
+data/HGDP_genotypes/chr21/hgdp1kgp_chr21.shapeit5_phased.filter1_SNP_maf005.rechr.vcf.gz
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Phased genotypes">
+##bcftools_viewCommand=view -iMAC>=2 --output /io/batch/8e4038/Filter__chr21-1rlI9/qced_chunk.bcf /io/batch/8e4038/inputs/hM0ec/hgdp1kgp_chr21.full.shapeit5_rare.bcf; Date=Fri Aug  4 19:05:36 2023
+##bcftools_viewCommand=view --min-alleles 2 --max-alleles 2 --types snps -Ou /storage/atkinson/shared_resources/reference/ReferencePanels/TGP_HGDP_jointcall/original_data_downloads/phased_haplotypes_v2/hgdp1kgp_chr21.filtered.SNV_INDEL.phased.shapeit5.bcf; Date=Tue Mar 26 14:25:15 2024
+##bcftools_viewCommand=view -q 0.005 -Ou; Date=Tue Mar 26 14:25:15 2024
+##bcftools_viewCommand=view -h data/HGDP_genotypes/chr21/hgdp1kgp_chr21.shapeit5_phased.filter1_SNP_maf005.rechr.vcf.gz; Date=Sat Nov 21 01:40:21 2026
+data/HGDP_genotypes/chr21/original/hgdp1kgp_chr21.filtered.SNV_INDEL.phased.shapeit5.bcf
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Phased genotypes">
+##FORMAT=<ID=PP,Number=1,Type=Float,Description="Phasing confidence">
+##bcftools_viewCommand=view -iMAC>=2 --output /io/batch/8e4038/Filter__chr21-1rlI9/qced_chunk.bcf /io/batch/8e4038/inputs/hM0ec/hgdp1kgp_chr21.full.shapeit5_rare.bcf; Date=Fri Aug  4 19:05:36 2023
+##bcftools_viewCommand=view -h data/HGDP_genotypes/chr21/original/hgdp1kgp_chr21.filtered.SNV_INDEL.phased.shapeit5.bcf; Date=Sat Nov 21 01:40:21 2026
+Coverage_table
+population	matched	missing	total	match_percent
+Adygei	14	2	16	87.50
+Balochi	21	3	24	87.50
+Candidate_files
+Shared_root
+=
+Hominid_Phase1_GitHub_CodeOnly
+Hominid_Phase1_GitHub_CodeOnly_FROM_NIBI.zip
+data
+manuscript_archive
+merged[-1][1]:
+phase1_data_release
+phase1_plot_env
+phase2_homo
+phase3_methylation
+result[-1][1]:
+results
+scripts
+start:
+tools
+Data_directories
+HGDP_genotypes
+archaic_chr21
+archaic_genomewide
+introgression
+reference
+ls: cannot access '/io/batch/8e4038/inputs/hM0ec': No such file or directory
+ls: cannot access '/storage/atkinson/shared_resources/reference/ReferencePanels/TGP_HGDP_jointcall': No such file or directory

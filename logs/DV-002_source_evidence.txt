@@ -1,0 +1,91 @@
+if proc.wait() != 0:
+    raise RuntimeError("bcftools query failed")
+
+def genotype_bases(record, sample_index):
+    ref, alt = record[:2]
+    gt = record[2 + sample_index].replace("|", "/")
+
+    alleles = [ref]
+    if alt != ".":
+        alleles.extend(alt.split(","))
+
+    parts = gt.split("/")
+    if len(parts) != 2 or "." in parts:
+        return None
+
+    try:
+        bases = [alleles[int(x)] for x in parts]
+    except (ValueError, IndexError):
+        return None
+
+    if any(x not in ("A", "C", "G", "T") for x in bases):
+        return None
+
+    return bases
+
+def classify(a, b, sample_index):
+    c = genotype_bases(a, sample_index)
+    g = genotype_bases(b, sample_index)
+
+    if c is None or g is None:
+        return "missing"
+
+    if c == ["C", "C"] and g == ["G", "G"]:
+        return "retained"
+
+    if "C" not in c or "G" not in g:
+        return "disrupted"
+
+    return "ambiguous_heterozygous"
+
+with gzip.open(out, "wt", newline="") as f:
+    writer = csv.writer(f, delimiter="\t")
+    writer.writerow([
+        "chr", "pos_C", "pos_G",
+        "modern_human", *samples
+    ])
+
+    for a, (b, ref) in sorted(pairs.items()):
+        center = records.get(a)
+        neighbor = records.get(b)
+
+        if center is None or neighbor is None:
+            qc["missing_bcf_pair"] += 1
+            continue
+
+        # Ensure reference alleles agree with reconstructed
+        # modern-human reference bases.
+        if center[0] != ref[0] or neighbor[0] != ref[1]:
+            qc["reference_mismatch"] += 1
+            continue
+
+        modern = "retained" if ref == "CG" else "disrupted"
+
+        states = [
+            classify(center, neighbor, i)
+            for i in range(4)
+        ]
+
+        qc["both_bcf_records"] += 1
+
+        if all(
+            s in ("retained", "disrupted")
+            for s in states
+        ):
+            qc["common_callable"] += 1
+            qc[f"modern_{modern}"] += 1
+            for sample, state in zip(samples, states):
+                qc[f"{sample}_{state}"] += 1
+        else:
+            qc["at_least_one_unresolved"] += 1
+
+        writer.writerow([
+            chrom, a, b, modern, *states
+pattern	count	percentage
+RRRRR	2557297	85.12899023
+DDDDD	306388	10.19924595
+DRRRR	38248	1.27322467
+DDRDR	55	0.00183088
+DRRDD	54	0.00179759
+##contig=<ID=chr22,length=50818468,assembly=hg38.fa>
+##liftOverProgram=CrossMap,version=0.6.3,website=https://crossmap.readthedocs.io/en/latest/

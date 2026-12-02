@@ -1,0 +1,16 @@
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Phased genotypes">
+##FORMAT=<ID=PP,Number=1,Type=Float,Description="Phasing confidence">
+##bcftools_viewCommand=view -iMAC>=2 --output /io/batch/8e4038/Filter__chr21-1rlI9/qced_chunk.bcf /io/batch/8e4038/inputs/hM0ec/hgdp1kgp_chr21.full.shapeit5_rare.bcf; Date=Fri Aug  4 19:05:36 2023
+##bcftools_viewCommand=view --samples-file phase2_homo/results/haplotype_CG/chr21_introgression_samples.txt --regions-file phase2_homo/results/haplotype_CG/chr21_ancestral_CG_positions.bed --regions-overlap 2 --output-type b --output phase2_homo/results/haplotype_CG/chr21_ancestral_CG_phased_variants.bcf phase2_homo/data/HGDP_genotypes/chr21/original/hgdp1kgp_chr21.filtered.SNV_INDEL.phased.shapeit5.bcf; Date=Sat Oct 17 12:51:06 2026
+##bcftools_viewCommand=view -h results/haplotype_CG/chr21_ancestral_CG_phased_variants.bcf; Date=Sat Nov 21 01:39:03 2026
+Sample_count
+697
+4ed72ceb915848bc3abd0e382e86d31df162d40e51daaa7cf17ea2756963e3c4  scripts/reconstruct_chr21_matched_CG_matrix.py
+007d51f35b129f0893cc467e31897e610669a7c86cd5da2f1b578f395955f7a8  scripts/compare_chr21_within_individual_CG.py
+scripts/reconstruct_chr21_matched_CG_matrix.py:50:    base1.append(bytearray(ref[0].encode() * n_haplotypes))
+scripts/reconstruct_chr21_matched_CG_matrix.py:51:    base2.append(bytearray(ref[1].encode() * n_haplotypes))
+scripts/reconstruct_chr21_matched_CG_matrix.py:62:    "-f", r"%POS\t%REF\t%ALT[\t%GT]\n",
+scripts/reconstruct_chr21_matched_CG_matrix.py:143:                state = 2
+scripts/reconstruct_chr21_matched_CG_matrix.py:145:                state = 0
+scripts/reconstruct_chr21_matched_CG_matrix.py:147:                state = 1
+scripts/compare_chr21_within_individual_CG.py:124:                if intro_state not in (0, 1) or other_state not in (0, 1):

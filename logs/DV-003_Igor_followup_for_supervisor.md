@@ -1,0 +1,9 @@
+# DV-003 follow-up request to supervisor · 21 November 2026
+
+Igor confirms the original FASTA release and checksums are unavailable. He directs us to use the project phase3 hg19-to-hg38 chain and standard chromosome-prefixed hg19 and hg38 references, recording exact identities and checksums. The compressed chain SHA-256 is 5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d. The reference directory contains no chr22 FASTA. The earlier validation plan required the same chain and FASTAs as the historical conversion, which cannot currently be established.
+
+Please decide whether to amend that precondition to allow the specified chain and documented standard references for the prespecified chr22 transfer dry run, with historical reference identity explicitly unresolved. The fixed transfer thresholds and label-blind procedure remain as written unless separately amended.
+
+Igor also confirms MAC >= 2 for the existing phased files, and recommends those for the primary pilot, with an unphased per-sample gVCF sensitivity analysis for private variants. The approved disposition specifies T1 as a lower bound and DEFICIT uninterpretable unless a singleton-inclusive input is obtained. Please clarify whether the proposed sensitivity changes that interpretation and whether limited chr22 gVCF acquisition, cohort selection, GQ >=30 and 20/40 sensitivities are authorized. His proposed cohort is five unrelated eligible individuals each from French, Han, Papuan and Yoruba, alphabetically selected after checking sample membership and callable-data availability. The existing disposition restricts modern work to inventory and scope.
+
+Phase 2, final G0 rerun, source adoption and pilot counts remain on hold pending the applicable disposition and written student approval. No dry-run outcome is yet available.

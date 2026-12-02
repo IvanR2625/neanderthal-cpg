@@ -1,0 +1,666 @@
+genotype_validation:
+total 330M
+-rw-r----- 1 vasilisa def-vasilisa  3.9M 2026-10-16 20:32 HGDP00765_filtered_GT.tsv
+-rw-r----- 1 vasilisa def-vasilisa   24M 2026-10-16 20:31 HGDP00765_original_GT.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.1K 2026-10-16 20:09 HGDP_sample_coverage.tsv
+-rw-r----- 1 vasilisa def-vasilisa  7.9K 2026-10-16 20:34 all_HGDP_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  1.5M 2026-10-21 00:43 chr10_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  942K 2026-10-21 00:43 chr10_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:43 chr10_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   13M 2026-10-21 00:43 chr10_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.4M 2026-10-21 00:44 chr10_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.0M 2026-10-21 00:44 chr10_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.4M 2026-10-21 00:41 chr11_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  747K 2026-10-21 00:41 chr11_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:41 chr11_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  8.7M 2026-10-21 00:41 chr11_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.6M 2026-10-21 00:42 chr11_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.4M 2026-10-21 00:42 chr11_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.6M 2026-10-21 00:45 chr12_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1005K 2026-10-21 00:45 chr12_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:45 chr12_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   14M 2026-10-21 00:45 chr12_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.4M 2026-10-21 00:47 chr12_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.0M 2026-10-21 00:46 chr12_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.1M 2026-10-21 00:53 chr13_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  600K 2026-10-21 00:53 chr13_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:53 chr13_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.2M 2026-10-21 00:53 chr13_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.2M 2026-10-21 00:54 chr13_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  982K 2026-10-21 00:54 chr13_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.2M 2026-10-21 00:57 chr14_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  698K 2026-10-21 00:57 chr14_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:57 chr14_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  7.7M 2026-10-21 00:57 chr14_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.4M 2026-10-21 00:58 chr14_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.2M 2026-10-21 00:58 chr14_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  875K 2026-10-21 01:01 chr15_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  515K 2026-10-21 01:01 chr15_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 01:01 chr15_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  5.5M 2026-10-21 01:01 chr15_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1009K 2026-10-21 01:02 chr15_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  840K 2026-10-21 01:02 chr15_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  721K 2026-10-21 01:04 chr16_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  414K 2026-10-21 01:04 chr16_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 01:04 chr16_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  4.1M 2026-10-21 01:04 chr16_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  858K 2026-10-21 01:05 chr16_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  713K 2026-10-21 01:05 chr16_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  562K 2026-10-21 01:10 chr17_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  293K 2026-10-21 01:10 chr17_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 01:10 chr17_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  2.4M 2026-10-21 01:10 chr17_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  590K 2026-10-21 01:11 chr17_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  489K 2026-10-21 01:11 chr17_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  824K 2026-10-21 01:10 chr18_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  451K 2026-10-21 01:10 chr18_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 01:10 chr18_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  4.7M 2026-10-21 01:10 chr18_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  949K 2026-10-21 01:10 chr18_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  789K 2026-10-21 01:10 chr18_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  388K 2026-10-20 22:47 chr19_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  212K 2026-10-20 22:47 chr19_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-20 22:47 chr19_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  2.1M 2026-10-20 22:47 chr19_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  487K 2026-10-20 22:47 chr19_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  404K 2026-10-20 22:47 chr19_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.3M 2026-10-20 23:44 chr1_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.4M 2026-10-20 23:44 chr1_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-20 23:44 chr1_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   17M 2026-10-20 23:44 chr1_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  3.2M 2026-10-20 23:46 chr1_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.7M 2026-10-20 23:46 chr1_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  622K 2026-10-20 22:21 chr20_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  340K 2026-10-20 22:21 chr20_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-20 22:21 chr20_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  3.2M 2026-10-20 22:21 chr20_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  720K 2026-10-20 22:39 chr20_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  597K 2026-10-20 22:39 chr20_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.3M 2026-10-16 20:10 chr21_VCF_variant_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa   141 2026-10-16 21:06 chr21_ancestral_CG_variant_coverage.tsv
+-rw-r----- 1 vasilisa def-vasilisa  200K 2026-10-16 20:24 chr21_conflict_aware_ancestry_mask.tsv
+-rw-r----- 1 vasilisa def-vasilisa  134K 2026-10-16 20:10 chr21_introgression_SNP_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-20 17:45 chr21_matched_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   224 2026-10-16 20:21 chr21_phase_orientation_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  140K 2026-10-16 20:13 chr21_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa   44K 2026-10-16 20:14 chr21_phase_validation_VCF_alleles.tsv
+-rw-r----- 1 vasilisa def-vasilisa   33K 2026-10-16 20:14 chr21_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  375K 2026-10-20 17:46 chr21_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.9K 2026-10-16 20:22 chr21_reconciled_segment_overlaps.tsv
+-rw-r----- 1 vasilisa def-vasilisa  383K 2026-10-16 20:22 chr21_reconciled_segments_before_order_audit.tsv
+-rw-r----- 1 vasilisa def-vasilisa  310K 2026-10-20 17:45 chr21_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  537K 2026-10-16 20:14 chr21_segment_phase_marker_coverage.tsv
+-rw-r----- 1 vasilisa def-vasilisa  423K 2026-10-20 17:36 chr22_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  220K 2026-10-20 17:36 chr22_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-20 17:36 chr22_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  2.1M 2026-10-20 17:36 chr22_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  508K 2026-10-20 19:40 chr22_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  422K 2026-10-20 17:42 chr22_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.2M 2026-10-20 23:44 chr2_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.2M 2026-10-20 23:45 chr2_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-20 23:45 chr2_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   15M 2026-10-20 23:44 chr2_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.4M 2026-10-20 23:46 chr2_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.0M 2026-10-20 23:46 chr2_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.3M 2026-10-20 23:40 chr3_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.3M 2026-10-20 23:40 chr3_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-20 23:40 chr3_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   14M 2026-10-20 23:40 chr3_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.5M 2026-10-20 23:42 chr3_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.1M 2026-10-20 23:42 chr3_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.1M 2026-10-21 00:02 chr4_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.2M 2026-10-21 00:02 chr4_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:02 chr4_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   15M 2026-10-21 00:02 chr4_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.5M 2026-10-21 00:04 chr4_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.1M 2026-10-21 00:04 chr4_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.0M 2026-10-21 00:08 chr5_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.0M 2026-10-21 00:08 chr5_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:08 chr5_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   11M 2026-10-21 00:08 chr5_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.8M 2026-10-21 00:09 chr5_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.5M 2026-10-21 00:09 chr5_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.2M 2026-10-21 00:08 chr6_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.3M 2026-10-21 00:08 chr6_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:08 chr6_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   16M 2026-10-21 00:08 chr6_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.7M 2026-10-21 00:10 chr6_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.2M 2026-10-21 00:10 chr6_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.4M 2026-10-21 00:24 chr7_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  742K 2026-10-21 00:24 chr7_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:24 chr7_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  9.3M 2026-10-21 00:24 chr7_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.7M 2026-10-21 00:25 chr7_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.4M 2026-10-21 00:25 chr7_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.2M 2026-10-21 00:27 chr8_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  612K 2026-10-21 00:27 chr8_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:27 chr8_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.7M 2026-10-21 00:27 chr8_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.3M 2026-10-21 00:29 chr8_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.1M 2026-10-21 00:29 chr8_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.2M 2026-10-21 00:25 chr9_phase_validation_SNPs.tsv
+-rw-r----- 1 vasilisa def-vasilisa  769K 2026-10-21 00:25 chr9_phase_validation_positions.txt
+-rw-r----- 1 vasilisa def-vasilisa  6.9K 2026-10-21 00:25 chr9_phase_validation_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa   11M 2026-10-21 00:25 chr9_phase_validation_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.1M 2026-10-21 00:26 chr9_reconciled_introgression_segments.tsv
+-rw-r----- 1 vasilisa def-vasilisa  1.7M 2026-10-21 00:26 chr9_segment_phase_concordance.tsv
+-rw-r----- 1 vasilisa def-vasilisa  2.9M 2026-10-16 20:34 filtered_chr21_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa   35K 2026-10-16 20:31 filtered_chr21_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  2.4M 2026-10-16 20:33 filtered_chr21_variant_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa  4.7M 2026-10-16 20:33 filtered_chr21_variant_regions.bed
+-rw-r----- 1 vasilisa def-vasilisa  2.7K 2026-10-21 15:01 genomewide_introgression_phase_selection_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa   35K 2026-10-16 20:31 original_chr21_samples.txt
+
+haplotype_CG:
+total 19G
+drwxr-s--- 2 vasilisa def-vasilisa 4.0K 2026-10-27 20:35 archaic_mutation_test
+-rw-r----- 1 vasilisa def-vasilisa 536K 2026-10-21 22:49 chr10_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  322 2026-10-21 22:49 chr10_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  20M 2026-10-21 00:43 chr10_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:43 chr10_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 977M 2026-10-21 00:43 chr10_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa  10M 2026-10-21 00:49 chr10_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 523K 2026-10-21 22:49 chr11_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  283 2026-10-21 22:49 chr11_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  19M 2026-10-21 00:41 chr11_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:41 chr11_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 906M 2026-10-21 00:41 chr11_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 3.9M 2026-10-21 00:45 chr11_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 466K 2026-10-21 22:49 chr12_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  253 2026-10-21 22:49 chr12_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  19M 2026-10-21 00:45 chr12_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:45 chr12_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 907M 2026-10-21 00:45 chr12_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa  11M 2026-10-21 00:53 chr12_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 360K 2026-10-21 22:49 chr13_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  317 2026-10-21 22:49 chr13_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  12M 2026-10-21 00:53 chr13_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:53 chr13_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 569M 2026-10-21 00:53 chr13_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 2.7M 2026-10-21 00:56 chr13_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 343K 2026-10-21 22:49 chr14_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  251 2026-10-21 22:49 chr14_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  13M 2026-10-21 00:57 chr14_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:57 chr14_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 612M 2026-10-21 00:57 chr14_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 4.7M 2026-10-21 01:01 chr14_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 473K 2026-10-21 22:49 chr15_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  290 2026-10-21 22:49 chr15_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  12M 2026-10-21 01:01 chr15_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 01:01 chr15_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 598M 2026-10-21 01:01 chr15_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 4.6M 2026-10-21 01:03 chr15_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 480K 2026-10-21 22:49 chr16_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  281 2026-10-21 22:49 chr16_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  14M 2026-10-21 01:04 chr16_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 01:04 chr16_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 707M 2026-10-21 01:04 chr16_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 2.5M 2026-10-21 01:07 chr16_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 805K 2026-10-21 22:49 chr17_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  256 2026-10-21 22:49 chr17_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  15M 2026-10-21 01:10 chr17_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 01:10 chr17_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 754M 2026-10-21 01:10 chr17_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 1.1M 2026-10-21 01:12 chr17_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 382K 2026-10-21 22:49 chr18_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  250 2026-10-21 22:49 chr18_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.0M 2026-10-21 01:10 chr18_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 01:10 chr18_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 463M 2026-10-21 01:10 chr18_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 2.9M 2026-10-21 01:12 chr18_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 894K 2026-10-21 22:49 chr19_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  285 2026-10-21 22:49 chr19_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  12M 2026-10-20 22:47 chr19_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-20 22:47 chr19_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 589M 2026-10-20 22:47 chr19_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 1.3M 2026-10-20 22:48 chr19_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 748K 2026-10-21 22:48 chr1_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  319 2026-10-21 22:48 chr1_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  33M 2026-10-20 23:44 chr1_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-20 23:44 chr1_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.6G 2026-10-20 23:44 chr1_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa  11M 2026-10-20 23:55 chr1_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 896K 2026-10-20 22:39 chr20_incomplete_comparison_backup_20261021_143405.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 586K 2026-10-21 22:49 chr20_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  284 2026-10-21 22:49 chr20_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  11M 2026-10-20 20:38 chr20_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-20 20:38 chr20_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 535M 2026-10-20 20:38 chr20_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 1.5M 2026-10-21 12:10 chr20_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 1.5M 2026-10-21 12:10 chr20_reproducibility_test.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  35K 2026-10-17 12:51 chr21_BCF_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  303 2026-10-17 15:41 chr21_CG_block_bootstrap_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  166 2026-10-17 14:38 chr21_CG_genotype_matrix_audit.tsv
+-rw-r----- 1 vasilisa def-vasilisa  12M 2026-10-17 13:11 chr21_CG_introgression_assignments.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  68K 2026-10-17 15:40 chr21_CG_population_1Mb_blocks.tsv
+-rw-r----- 1 vasilisa def-vasilisa  530 2026-10-17 13:20 chr21_CG_reference_haplotype_transitions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 4.2M 2026-10-17 13:03 chr21_ancestral_CG_phased_variants.bcf
+-rw-r----- 1 vasilisa def-vasilisa  19K 2026-10-17 13:03 chr21_ancestral_CG_phased_variants.bcf.csi
+-rw-r----- 1 vasilisa def-vasilisa 4.7M 2026-10-17 12:10 chr21_ancestral_CG_positions.bed
+-rw-r----- 1 vasilisa def-vasilisa 862K 2026-10-17 13:28 chr21_candidate_control_intervals.tsv
+-rw-r----- 1 vasilisa def-vasilisa 4.5K 2026-10-17 15:38 chr21_equal_weight_CG_by_population.tsv
+-rw-r----- 1 vasilisa def-vasilisa  262 2026-10-17 15:38 chr21_equal_weight_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  353 2026-10-19 21:27 chr21_explicit_none_CG_block_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa 5.4M 2026-10-19 21:18 chr21_explicit_none_CG_comparison.tsv
+-rw-r----- 1 vasilisa vasilisa     762K 2026-10-21 22:49 chr21_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 762K 2026-10-21 22:46 chr21_independent_population_CG_comparison_optimized.tsv.gz
+-rw-r----- 1 vasilisa vasilisa      322 2026-10-21 22:49 chr21_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  322 2026-10-21 22:46 chr21_independent_population_CG_summary_optimized.tsv
+-rw-r----- 1 vasilisa def-vasilisa  813 2026-10-17 13:19 chr21_introgressed_CG_reconstruction_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa 6.9K 2026-10-17 12:10 chr21_introgression_samples.txt
+-rw-r----- 1 vasilisa def-vasilisa  292 2026-10-17 15:36 chr21_matched_CG_comparison_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa 4.9M 2026-10-20 14:34 chr21_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-20 14:34 chr21_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 252M 2026-10-20 14:34 chr21_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 1.7M 2026-10-17 13:35 chr21_matched_introgression_CG_positions.bed
+-rw-r----- 1 vasilisa def-vasilisa 4.4M 2026-10-17 13:35 chr21_matched_introgression_CG_positions.tsv
+drwxr-s--- 2 vasilisa def-vasilisa 4.0K 2026-10-20 16:52 chr21_original_reproduction
+-rw-r----- 1 vasilisa def-vasilisa  504 2026-10-20 19:28 chr21_phase_consistent_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.9M 2026-10-20 17:08 chr21_phase_corrected_CG.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  161 2026-10-20 19:16 chr21_phase_corrected_CG_conservative_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 671K 2026-10-20 19:25 chr21_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 329K 2026-10-20 17:51 chr21_phase_corrected_CG_sample_order_fixed.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  540 2026-10-20 17:55 chr21_phase_corrected_CG_sample_order_fixed_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa  33M 2026-10-17 14:23 chr21_population_matched_control_pairs.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  312 2026-10-17 14:23 chr21_population_matched_control_pairs_summary.tsv
+drwxr-s--- 2 vasilisa def-vasilisa 4.0K 2026-10-20 14:31 chr21_pre_harmonization_backup
+-rw-r----- 1 vasilisa def-vasilisa 6.8M 2026-10-19 21:41 chr21_same_observation_control_comparison.tsv
+-rw-r----- 1 vasilisa def-vasilisa  569 2026-10-19 21:42 chr21_same_observation_paired_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa  407 2026-10-17 15:52 chr21_strict_CG_reference_transition_comparison.tsv
+-rw-r----- 1 vasilisa def-vasilisa  419 2026-10-17 15:53 chr21_strict_CG_transition_block_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa  44K 2026-10-17 15:48 chr21_strict_ge095_CG_1Mb_blocks.tsv
+-rw-r----- 1 vasilisa def-vasilisa  303 2026-10-17 15:49 chr21_strict_ge095_CG_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa  236 2026-10-17 15:48 chr21_strict_ge095_CG_comparison.tsv
+-rw-r----- 1 vasilisa def-vasilisa 7.3M 2026-10-17 15:47 chr21_strict_ge095_introgression_CG.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  44K 2026-10-19 16:29 chr21_verified_CG_1Mb_blocks.tsv
+-rw-r----- 1 vasilisa def-vasilisa  235 2026-10-19 16:29 chr21_verified_CG_comparison.tsv
+-rw-r----- 1 vasilisa def-vasilisa  351 2026-10-19 16:33 chr21_verified_vs_original_block_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa  288 2026-10-19 21:57 chr21_within_individual_block_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa 2.5K 2026-10-19 21:58 chr21_within_individual_block_robustness.tsv
+-rw-r----- 1 vasilisa def-vasilisa  37K 2026-10-20 13:27 chr21_within_individual_influence.tsv
+-rw-r----- 1 vasilisa def-vasilisa 6.5K 2026-10-20 13:26 chr21_within_individual_population_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa 4.4M 2026-10-20 15:30 chr21_within_individual_verified_CG.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  584 2026-10-20 19:45 chr22_denisovan_leave_one_block_out.tsv
+-rw-r----- 1 vasilisa def-vasilisa 622K 2026-10-21 22:49 chr22_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  256 2026-10-21 22:49 chr22_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa 6.9M 2026-10-20 14:22 chr22_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-20 14:22 chr22_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 351M 2026-10-20 14:22 chr22_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa  498 2026-10-20 19:44 chr22_phase_consistent_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.4M 2026-10-20 19:43 chr22_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 8.1M 2026-10-20 14:29 chr22_within_individual_verified_CG.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 539K 2026-10-21 22:48 chr2_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  254 2026-10-21 22:48 chr2_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  33M 2026-10-20 23:44 chr2_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-20 23:44 chr2_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.6G 2026-10-20 23:44 chr2_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 7.9M 2026-10-20 23:54 chr2_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 628K 2026-10-21 22:48 chr3_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  322 2026-10-21 22:48 chr3_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  25M 2026-10-20 23:40 chr3_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-20 23:40 chr3_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.2G 2026-10-20 23:40 chr3_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 6.6M 2026-10-20 23:48 chr3_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 485K 2026-10-21 22:48 chr4_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  282 2026-10-21 22:48 chr4_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  21M 2026-10-21 00:02 chr4_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:02 chr4_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.1G 2026-10-21 00:02 chr4_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 6.8M 2026-10-21 00:09 chr4_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 597K 2026-10-21 22:48 chr5_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  288 2026-10-21 22:48 chr5_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  22M 2026-10-21 00:08 chr5_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:08 chr5_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.1G 2026-10-21 00:08 chr5_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 7.0M 2026-10-21 00:14 chr5_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 701K 2026-10-21 22:48 chr6_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  254 2026-10-21 22:48 chr6_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  22M 2026-10-21 00:08 chr6_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:08 chr6_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.1G 2026-10-21 00:08 chr6_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 7.7M 2026-10-21 00:15 chr6_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 543K 2026-10-21 22:48 chr7_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  282 2026-10-21 22:48 chr7_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  21M 2026-10-21 00:24 chr7_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:24 chr7_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 1.1G 2026-10-21 00:24 chr7_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 5.2M 2026-10-21 00:30 chr7_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 575K 2026-10-21 22:48 chr8_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  322 2026-10-21 22:48 chr8_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  19M 2026-10-21 00:27 chr8_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:27 chr8_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 936M 2026-10-21 00:27 chr8_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 2.9M 2026-10-21 00:32 chr8_phase_corrected_CG_phase_consistent_controls.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 365K 2026-10-21 22:49 chr9_independent_population_CG_comparison.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa  282 2026-10-21 22:49 chr9_independent_population_CG_summary.tsv
+-rw-r----- 1 vasilisa def-vasilisa  17M 2026-10-21 00:25 chr9_matched_CG_matrix_positions.tsv
+-rw-r----- 1 vasilisa def-vasilisa 9.6K 2026-10-21 00:25 chr9_matched_CG_matrix_samples.tsv
+-rw-r----- 1 vasilisa def-vasilisa 798M 2026-10-21 00:25 chr9_matched_CG_states.bin
+-rw-r----- 1 vasilisa def-vasilisa 7.2M 2026-10-21 00:30 chr9_phase_corrected_CG_phase_consistent_controls.tsv.gz
+drwxr-s--- 2 vasilisa def-vasilisa 4.0K 2026-10-23 19:23 corrected_independent_controls
+-rw-r----- 1 vasilisa def-vasilisa  327 2026-10-21 22:03 denisovan_50_100kb_individual_cluster_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa 5.0K 2026-10-21 22:00 denisovan_50_100kb_individual_sufficient_statistics.tsv
+-rw-r----- 1 vasilisa def-vasilisa  668 2026-10-21 14:56 genomewide_CG_cluster_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa 394K 2026-10-21 14:44 genomewide_CG_individual_block_sufficient_statistics.tsv.gz
+-rw-r----- 1 vasilisa def-vasilisa 4.3K 2026-10-21 14:59 genomewide_CG_leave_one_chromosome_out.tsv
+-rw-r----- 1 vasilisa def-vasilisa  925 2026-10-21 21:58 genomewide_CG_length_strata_chromosome_bootstrap.tsv
+-rw-r----- 1 vasilisa def-vasilisa  18K 2026-10-21 21:58 genomewide_CG_length_strata_leave_one_chromosome_out.tsv
+-rw-r----- 1 vasilisa vasilisa     9.5K 2026-10-21 21:38 genomewide_CG_segment_length_by_chromosome.tsv
+-rw-r----- 1 vasilisa vasilisa      629 2026-10-21 21:38 genomewide_CG_segment_length_strata.tsv
+-rw-r----- 1 vasilisa def-vasilisa 2.8K 2026-10-21 14:38 genomewide_phase_corrected_CG_summary.tsv
+drwxr-s--- 2 vasilisa def-vasilisa 4.0K 2026-11-03 14:56 matched_target_decomposition
+-rw-r----- 1 vasilisa def-vasilisa   10 2026-10-17 13:16 pilot_samples.txt
+drwxr-s--- 2 vasilisa def-vasilisa 4.0K 2026-10-22 17:39 statistical_validation
+drwxr-s--- 2 vasilisa def-vasilisa 4.0K 2026-10-21 22:38 strict_control_masks
+drwxr-s--- 2 vasilisa def-vasilisa 4.0K 2026-10-23 19:07 validation_chr1
+FILE haplotype_CG/chr21_BCF_samples.txt
+LP6005441-DNA_F08
+HGDP00843
+HGDP00392
+4091 haplotype_CG/chr21_BCF_samples.txt
+FILE haplotype_CG/chr21_CG_block_bootstrap_summary.tsv
+ancestry	genomic_blocks	resolved_observations	observed_difference_pp	bootstrap_CI_low_pp	bootstrap_CI_high_pp	fraction_bootstrap_nonpositive	bootstrap_replicates
+Neanderthal	31	1633314	0.22869607	0.09757851	0.35604073	0.000500	10000
+Denisova	14	153846	0.60569769	0.37646228	0.93553040	0.000500	10000
+3 haplotype_CG/chr21_CG_block_bootstrap_summary.tsv
+FILE haplotype_CG/chr21_CG_genotype_matrix_audit.tsv
+metric	count
+homozygous_reference	59637159
+indel_or_complex_records	1334
+7 haplotype_CG/chr21_CG_genotype_matrix_audit.tsv
+FILE haplotype_CG/chr21_CG_introgression_assignments.tsv.gz
+sample	haplotype	ancestry	chrom	CG_start_pos1	CG_end_pos1	reference_dinucleotide	reference_CG_status
+HGDP00001	hap1	Neanderthal	chr21	19479071	19479072	CG	ancestral_CG_retained
+HGDP00001	hap1	Neanderthal	chr21	19479393	19479394	CG	ancestral_CG_retained
+1964215 lines
+FILE haplotype_CG/chr21_CG_population_1Mb_blocks.tsv
+ancestry	population	chrom	block_start0	block_end0	resolved_observations	intro_disrupted_sum	control_disrupted_sum	unresolved_observations	difference_percentage_points
+Denisova	Adygei	chr21	16000000	17000000	147	10.00000000	10.40000000	1	-0.272109
+Denisova	Adygei	chr21	17000000	18000000	539	33.00000000	26.80000000	0	1.150278
+812 haplotype_CG/chr21_CG_population_1Mb_blocks.tsv
+FILE haplotype_CG/chr21_CG_reference_haplotype_transitions.tsv
+ancestry	transition	count
+Both	disrupted_both	9835
+Both	new_disruption	602
+19 haplotype_CG/chr21_CG_reference_haplotype_transitions.tsv
+FILE haplotype_CG/chr21_ancestral_CG_phased_variants.bcf
+Binary: metadata only
+FILE haplotype_CG/chr21_ancestral_CG_phased_variants.bcf.csi
+Binary: metadata only
+FILE haplotype_CG/chr21_ancestral_CG_positions.bed
+Binary: metadata only
+FILE haplotype_CG/chr21_candidate_control_intervals.tsv
+sample	chrom	start	end	label
+HGDP00001	chr21	13322000	14393000	no_detected_archaic_segment
+HGDP00001	chr21	14418000	17417000	no_detected_archaic_segment
+14010 haplotype_CG/chr21_candidate_control_intervals.tsv
+FILE haplotype_CG/chr21_equal_weight_CG_by_population.tsv
+ancestry	population	resolved_introgressed_observations	unresolved_introgressed_observations	intro_disruption_percent	control_disruption_percent	difference_percentage_points
+Denisova	Adygei	686	1	6.268222	5.422741	0.845481
+Denisova	Balochi	593	0	10.455312	9.376054	1.079258
+83 haplotype_CG/chr21_equal_weight_CG_by_population.tsv
+FILE haplotype_CG/chr21_equal_weight_CG_summary.tsv
+ancestry	resolved_introgressed_observations	unresolved_introgressed_observations	intro_disruption_percent	control_disruption_percent	difference_percentage_points
+Denisova	153846	64	8.086658	7.480960	0.605698
+Neanderthal	1633314	566	8.866819	8.638123	0.228696
+3 haplotype_CG/chr21_equal_weight_CG_summary.tsv
+FILE haplotype_CG/chr21_explicit_none_CG_block_bootstrap.tsv
+ancestry	threshold	observations	blocks	difference_pp	CI95_lower_pp	CI95_upper_pp	bootstrap_iterations
+Neanderthal	all_none	61159	21	0.157315	-0.135358	0.644166	10000
+Neanderthal	none_ge095	2084	4	0.431862	-1.011303	2.48227	10000
+5 haplotype_CG/chr21_explicit_none_CG_block_bootstrap.tsv
+FILE haplotype_CG/chr21_explicit_none_CG_comparison.tsv
+ancestry	threshold	population	CG_start_pos1	introgressed_sample	introgressed_haplotype	intro_state	control_mean	n_resolved_control_haplotypes	difference	block_1Mb
+Neanderthal	all_none	Adygei	29609477	HGDP01398	hap2	0	0.00000000	2	0.00000000	29
+Neanderthal	all_none	Adygei	29609563	HGDP01398	hap2	0	0.00000000	2	0.00000000	29
+67247 haplotype_CG/chr21_explicit_none_CG_comparison.tsv
+FILE haplotype_CG/chr21_independent_population_CG_comparison.tsv.gz
+UNREADABLE
+FILE haplotype_CG/chr21_independent_population_CG_comparison_optimized.tsv.gz
+ancestry	sample	population	CG_start_pos1	introgressed_haplotype	intro_state	control_mean_disruption	difference	control_individuals	control_haplotypes	block_1Mb
+Denisova	HGDP00121	Hazara	16936024	hap2	0	0.00000000	0.00000000	12	24	16
+Denisova	HGDP00121	Hazara	16936546	hap2	0	0.00000000	0.00000000	12	24	16
+193099 lines
+FILE haplotype_CG/chr21_independent_population_CG_summary.tsv
+UNREADABLE
+FILE haplotype_CG/chr21_independent_population_CG_summary_optimized.tsv
+ancestry	metric	value
+Neanderthal	matched	182099
+Neanderthal	no_resolved_controls	713
+10 haplotype_CG/chr21_independent_population_CG_summary_optimized.tsv
+FILE haplotype_CG/chr21_introgressed_CG_reconstruction_summary.tsv
+ancestry	CG_status	evidence	count
+Both	disrupted	observed_alternate	614
+Both	disrupted	reference_inferred	9823
+19 haplotype_CG/chr21_introgressed_CG_reconstruction_summary.tsv
+FILE haplotype_CG/chr21_introgression_samples.txt
+HGDP00001
+HGDP00003
+HGDP00005
+697 haplotype_CG/chr21_introgression_samples.txt
+FILE haplotype_CG/chr21_matched_CG_comparison_summary.tsv
+ancestry	matched_pairs	resolved_pairs	intro_unresolved_pairs	control_unresolved_pairs	intro_disruption_rate	control_disruption_rate	difference_percentage_points
+Neanderthal	7839207	7836192	2753	262	0.08857989	0.08627079	0.230909
+Denisova	676123	675843	273	7	0.07961612	0.07382632	0.578981
+3 haplotype_CG/chr21_matched_CG_comparison_summary.tsv
+FILE haplotype_CG/chr21_matched_CG_matrix_positions.tsv
+site_index	CG_start_pos1	CG_end_pos1	reference_dinucleotide
+0	5127718	5127719	CG
+1	5127734	5127735	CG
+186700 haplotype_CG/chr21_matched_CG_matrix_positions.tsv
+FILE haplotype_CG/chr21_matched_CG_matrix_samples.tsv
+sample_index	sample
+0	HGDP00843
+1	HGDP00392
+707 haplotype_CG/chr21_matched_CG_matrix_samples.tsv
+FILE haplotype_CG/chr21_matched_CG_states.bin
+Binary: metadata only
+FILE haplotype_CG/chr21_matched_introgression_CG_positions.bed
+Binary: metadata only
+FILE haplotype_CG/chr21_matched_introgression_CG_positions.tsv
+chrom	CG_start_pos1	CG_end_pos1	reference_dinucleotide	reference_CG_status	introgression_categories
+chr21	13904390	13904391	CG	ancestral_CG_retained	Denisova
+chr21	13904444	13904445	CG	ancestral_CG_retained	Denisova
+72884 haplotype_CG/chr21_matched_introgression_CG_positions.tsv
+FILE haplotype_CG/chr21_original_reproduction
+Binary: metadata only
+FILE haplotype_CG/chr21_phase_consistent_bootstrap.tsv
+ancestry	bootstrap_method	n_clusters	effect_pp	CI_lower_pp	CI_upper_pp	fraction_positive	fraction_negative
+Neanderthal	individual	208	-0.006113896330550584	-0.08214286169665415	0.06521600840233957	0.4265	0.5695
+Neanderthal	block	22	-0.006113896330550584	-0.09272706002001423	0.055376261968392466	0.4075	0.5865
+5 haplotype_CG/chr21_phase_consistent_bootstrap.tsv
+FILE haplotype_CG/chr21_phase_corrected_CG.tsv.gz
+ancestry	sample	CG_start_pos1	introgressed_haplotype	intro_state	opposite_state	difference	block_1Mb
+Denisova	HGDP00105	16920212	hap2	0	0	0	16
+Denisova	HGDP00105	16921344	hap2	1	0	1	16
+535969 lines
+FILE haplotype_CG/chr21_phase_corrected_CG_conservative_controls.tsv.gz
+ancestry	sample	CG_start_pos1	introgressed_haplotype	intro_state	opposite_state	difference	block_1Mb
+1 lines
+FILE haplotype_CG/chr21_phase_corrected_CG_phase_consistent_controls.tsv.gz
+ancestry	sample	CG_start_pos1	introgressed_haplotype	intro_state	opposite_state	difference	block_1Mb
+Denisova	HGDP00121	16936024	hap2	0	0	0	16
+Denisova	HGDP00121	16936546	hap2	0	0	0	16
+190316 lines
+FILE haplotype_CG/chr21_phase_corrected_CG_sample_order_fixed.tsv.gz
+ancestry	sample	CG_start_pos1	introgressed_haplotype	intro_state	opposite_state	difference	block_1Mb
+Denisova	HGDP00304	17448183	hap2	0	0	0	17
+Denisova	HGDP00304	17448253	hap2	0	0	0	17
+93243 lines
+FILE haplotype_CG/chr21_phase_corrected_CG_sample_order_fixed_bootstrap.tsv
+ancestry	method	observed_difference_pp	CI95_lower_pp	CI95_upper_pp	observations	individuals	genomic_blocks	bootstrap_replicates
+Neanderthal	individual	-0.09301460329271696	-0.21741131405753777	0.016952953772607915	86008	117	19	2000
+Neanderthal	genomic_block	-0.09301460329271696	-0.21049784620578316	-0.03146113058076657	86008	117	19	2000
+5 haplotype_CG/chr21_phase_corrected_CG_sample_order_fixed_bootstrap.tsv
+FILE haplotype_CG/chr21_population_matched_control_pairs.tsv.gz
+ancestry	chrom	CG_start_pos1	CG_end_pos1	introgressed_sample	introgressed_haplotype	population	control_sample	control_status
+Neanderthal	chr21	19479071	19479072	HGDP00001	hap1	Brahui	HGDP00031	no_detected_archaic_segment
+Neanderthal	chr21	19479071	19479072	HGDP00001	hap1	Brahui	HGDP00015	no_detected_archaic_segment
+8515331 lines
+FILE haplotype_CG/chr21_population_matched_control_pairs_summary.tsv
+ancestry	metric	count
+Denisova	introgressed_observations	156111
+Denisova	matched_pairs	676123
+9 haplotype_CG/chr21_population_matched_control_pairs_summary.tsv
+FILE haplotype_CG/chr21_pre_harmonization_backup
+Binary: metadata only
+FILE haplotype_CG/chr21_same_observation_control_comparison.tsv
+ancestry	threshold	population	CG_start_pos1	introgressed_sample	introgressed_haplotype	intro_state	original_control_mean	explicit_none_control_mean	original_difference	explicit_none_difference	control_mean_change	block_1Mb
+Neanderthal	all_none	Brahui	34201406	HGDP00003	hap1	0	0.00000000	0.00000000	0.00000000	0.00000000	0.00000000	34
+Neanderthal	all_none	Brahui	34201454	HGDP00003	hap1	0	0.00000000	0.00000000	0.00000000	0.00000000	0.00000000	34
+61508 haplotype_CG/chr21_same_observation_control_comparison.tsv
+FILE haplotype_CG/chr21_same_observation_paired_bootstrap.tsv
+ancestry	observations	blocks	original_pp	original_CI_lower	original_CI_upper	explicit_none_pp	explicit_CI_lower	explicit_CI_upper	paired_delta_pp	delta_CI_lower	delta_CI_upper
+Neanderthal	55974	21	0.4345023284560688	0.07420479207313055	0.9731270358306202	0.2883698588273127	-0.03786289039904537	0.7530856573779958	0.1461324696287561	0.015641137867170293	0.32913085758598365
+Denisova	2486	7	0.49041297948511675	0.1473094718772827	1.295643818065343	0.2681684106999196	-0.25348542281368813	1.1166253101736974	0.22224456878519716	-0.06487735513686466	0.4068441049429657
+3 haplotype_CG/chr21_same_observation_paired_bootstrap.tsv
+FILE haplotype_CG/chr21_strict_CG_reference_transition_comparison.tsv
+ancestry	reference_category	resolved_observations	intro_disruption_percent	control_disruption_percent	difference_percentage_points
+Denisova	reference_CG_disrupted	7817	90.853269	94.676133	-3.822865
+Denisova	reference_CG_retained	97051	1.727957	0.607232	1.120725
+5 haplotype_CG/chr21_strict_CG_reference_transition_comparison.tsv
+FILE haplotype_CG/chr21_strict_CG_transition_block_bootstrap.tsv
+ancestry	transition_category	genomic_blocks	resolved_observations	difference_pp	CI_low_pp	CI_high_pp
+Neanderthal	new_disruption	27	1050840	0.58020726	0.39045459	0.77026691
+Neanderthal	reference_disruption_persistence	27	97696	-3.18621028	-3.63332442	-2.71018035
+5 haplotype_CG/chr21_strict_CG_transition_block_bootstrap.tsv
+FILE haplotype_CG/chr21_strict_ge095_CG_1Mb_blocks.tsv
+ancestry	population	chrom	block_start0	block_end0	resolved_observations	intro_disrupted_sum	control_disrupted_sum	unresolved_observations
+Denisova	Adygei	chr21	17000000	18000000	539	33.00000000	26.80000000	0
+Denisova	Balochi	chr21	17000000	18000000	324	42.00000000	38.70000000	0
+586 haplotype_CG/chr21_strict_ge095_CG_1Mb_blocks.tsv
+FILE haplotype_CG/chr21_strict_ge095_CG_bootstrap.tsv
+ancestry	genomic_blocks	resolved_observations	observed_difference_pp	bootstrap_CI_low_pp	bootstrap_CI_high_pp	fraction_bootstrap_nonpositive	bootstrap_replicates
+Neanderthal	27	1148536	0.25983078	0.10609784	0.40754715	0.000900	10000
+Denisova	12	104868	0.75222343	0.43087903	1.15401711	0.000100	10000
+3 haplotype_CG/chr21_strict_ge095_CG_bootstrap.tsv
+FILE haplotype_CG/chr21_strict_ge095_CG_comparison.tsv
+ancestry	resolved_observations	unresolved_observations	intro_disruption_percent	control_disruption_percent	difference_percentage_points
+Neanderthal	1148536	452	8.982653	8.722822	0.259831
+Denisova	104868	18	8.371477	7.619253	0.752223
+3 haplotype_CG/chr21_strict_ge095_CG_comparison.tsv
+FILE haplotype_CG/chr21_strict_ge095_introgression_CG.tsv.gz
+sample	haplotype	ancestry	chrom	CG_start_pos1	CG_end_pos1	reference_dinucleotide	reference_CG_status	validated_mean_prob	qualifying_segment_count
+HGDP00001	hap1	Neanderthal	chr21	41783168	41783169	CG	ancestral_CG_retained	0.975490	1
+HGDP00001	hap1	Neanderthal	chr21	41783327	41783328	CG	ancestral_CG_retained	0.975490	1
+1261122 lines
+FILE haplotype_CG/chr21_verified_CG_1Mb_blocks.tsv
+ancestry	population	chrom	block_start0	block_end0	resolved_observations	intro_disrupted_sum	control_disrupted_sum	unresolved_observations
+Denisova	Adygei	chr21	17000000	18000000	498	33.00000000	26.00000000	0
+Denisova	Balochi	chr21	17000000	18000000	309	39.00000000	35.70000000	0
+586 haplotype_CG/chr21_verified_CG_1Mb_blocks.tsv
+FILE haplotype_CG/chr21_verified_CG_comparison.tsv
+ancestry	resolved_observations	unresolved_observations	intro_disruption_percent	control_disruption_percent	difference_percentage_points
+Neanderthal	1051376	449	8.951793	8.678655	0.273138
+Denisova	97152	18	8.383770	7.531077	0.852693
+3 haplotype_CG/chr21_verified_CG_comparison.tsv
+FILE haplotype_CG/chr21_verified_vs_original_block_bootstrap.tsv
+analysis	ancestry	physical_1Mb_blocks	resolved_observations	difference_pp	CI_low_pp	CI_high_pp
+original	Neanderthal	27	1148536	0.25983078	0.10120578	0.41048085
+original	Denisova	12	104868	0.75222343	0.43444926	1.15240875
+5 haplotype_CG/chr21_verified_vs_original_block_bootstrap.tsv
+FILE haplotype_CG/chr21_within_individual_block_bootstrap.tsv
+ancestry	paired_observations	blocks_1Mb	individuals	unique_CG_positions	difference_pp	CI_lower_pp	CI_upper_pp
+Neanderthal	492629	27	460	48591	0.2484628391751196	0.09819269155035767	0.39554236676034926
+Denisova	43385	10	78	11118	0.8574392070992278	0.5009016229212583	1.2815978011537759
+3 haplotype_CG/chr21_within_individual_block_bootstrap.tsv
+FILE haplotype_CG/chr21_within_individual_block_robustness.tsv
+ancestry	block_1Mb	observations	introgressed_only_disrupted	opposite_only_disrupted	block_effect_pp	leave_one_block_out_effect_pp
+Neanderthal	14	27212	290	267	0.0845215346170807	0.25804815896282257
+Neanderthal	15	15721	156	126	0.19082755549901406	0.2503627534031721
+38 haplotype_CG/chr21_within_individual_block_robustness.tsv
+FILE haplotype_CG/chr21_within_individual_influence.tsv
+ancestry	sample	paired_observations	introgressed_only_disrupted	opposite_only_disrupted	individual_effect_pp	leave_one_individual_out_pp
+Neanderthal	HGDP00001	1394	10	18	-0.5738880918220947	0.2507964619784828
+Neanderthal	HGDP00003	411	0	3	-0.7299270072992701	0.2492797906618612
+539 haplotype_CG/chr21_within_individual_influence.tsv
+FILE haplotype_CG/chr21_within_individual_population_summary.tsv
+ancestry	population	individuals	blocks_1Mb	paired_observations	introgressed_disruption_pct	opposite_disruption_pct	difference_pp
+Denisova	Yakut	8	2	5462	7.982424020505309	7.414866349322592	0.5675576711827173
+Denisova	PapuanHighlands	4	4	4490	9.53229398663697	8.708240534521158	0.8240534521158125
+79 haplotype_CG/chr21_within_individual_population_summary.tsv
+FILE haplotype_CG/chr21_within_individual_verified_CG.tsv.gz
+ancestry	sample	CG_start_pos1	introgressed_haplotype	intro_state	opposite_state	difference	block_1Mb
+Denisova	HGDP00031	44628003	hap2	0	0	0	44
+Denisova	HGDP00031	44628007	hap2	1	0	1	44
+1274511 lines
+FILE genotype_validation/chr21_VCF_variant_positions.txt
+21	5090094
+21	5090666
+21	5123919
+201028 genotype_validation/chr21_VCF_variant_positions.txt
+FILE genotype_validation/chr21_ancestral_CG_variant_coverage.tsv
+panel	CG_centers	SNP_records	SNP_positions	indel_records	indel_positions
+original	389764	84548	82795	844	754
+filtered	389764	17796	17724	0	0
+3 genotype_validation/chr21_ancestral_CG_variant_coverage.tsv
+FILE genotype_validation/chr21_conflict_aware_ancestry_mask.tsv
+sample	VCF_haplotype	chrom	start	end	ancestry	length_bp
+HGDP00001	hap1	chr21	19479000	19513000	Neanderthal	34000
+HGDP00001	hap1	chr21	41783000	41901000	Neanderthal	118000
+3541 genotype_validation/chr21_conflict_aware_ancestry_mask.tsv
+FILE genotype_validation/chr21_introgression_SNP_positions.txt
+chr21	13364051
+chr21	13393855
+chr21	13399541
+9145 genotype_validation/chr21_introgression_SNP_positions.txt
+FILE genotype_validation/chr21_matched_samples.txt
+HGDP00001
+HGDP00003
+HGDP00005
+706 genotype_validation/chr21_matched_samples.txt
+FILE genotype_validation/chr21_phase_orientation_summary.tsv
+ancestry	informative_segments	strong_agreement	strong_reversal	mixed_orientation	perfect_orientation	coherent_percent
+Neanderthal	2984	1461	1507	16	2949	99.46
+Denisova	393	183	202	8	376	97.96
+4 genotype_validation/chr21_phase_orientation_summary.tsv
+FILE genotype_validation/chr21_phase_validation_SNPs.tsv
+chrom	pos	ancestral	derived	snptype	ND	sharedwith
+chr21	13364051	G	A	linkedDAV	none	none
+chr21	13393855	T	C	linkedDAV	none	none
+2755 genotype_validation/chr21_phase_validation_SNPs.tsv
+FILE genotype_validation/chr21_phase_validation_VCF_alleles.tsv
+21	13364051	G	A
+21	13393855	T	C
+21	13399541	A	C
+2754 genotype_validation/chr21_phase_validation_VCF_alleles.tsv
+FILE genotype_validation/chr21_phase_validation_positions.txt
+21	13364051
+21	13393855
+21	13399541
+2754 genotype_validation/chr21_phase_validation_positions.txt
+FILE genotype_validation/chr21_reconciled_introgression_segments.tsv
+sample	haplotype	ancestry	start	end	mean_prob	supporting_variants	annotated_variants	informative_heterozygous	derived_on_assigned_hap	derived_on_opposite_hap	concordance_fraction	phase_status	inferred_VCF_haplotype
+HGDP00001	hap1	Neanderthal	19479000	19513000	0.924	12	8	0	0	0		INSUFFICIENT	
+HGDP00001	hap1	Neanderthal	33031000	33068000	0.93403	14	1	0	0	0		INSUFFICIENT	
+4809 genotype_validation/chr21_reconciled_introgression_segments.tsv
+FILE genotype_validation/chr21_reconciled_segment_overlaps.tsv
+sample	VCF_haplotype	segment1_start	segment1_end	segment1_ancestry	segment2_start	segment2_end	segment2_ancestry	overlap_bp	conflicting_ancestry
+HGDP00043	hap2	31957000	32015000	Neanderthal	31963000	32044000	Neanderthal	52000	0
+HGDP00197	hap2	42786000	42859000	Neanderthal	42858000	42940000	Neanderthal	1000	0
+22 genotype_validation/chr21_reconciled_segment_overlaps.tsv
+FILE genotype_validation/chr21_reconciled_segments_before_order_audit.tsv
+sample	haplotype	ancestry	start	end	mean_prob	supporting_variants	annotated_variants	informative_heterozygous	derived_on_assigned_hap	derived_on_opposite_hap	concordance_fraction	phase_status	inferred_VCF_haplotype
+HGDP00001	hap1	Neanderthal	19479000	19513000	0.924	12	8	8	8	0	1.0	AGREE	hap1
+HGDP00001	hap1	Neanderthal	33031000	33068000	0.93403	14	1	1	0	1	0.0	INSUFFICIENT	
+4809 genotype_validation/chr21_reconciled_segments_before_order_audit.tsv
+FILE genotype_validation/chr21_segment_phase_concordance.tsv
+sample	haplotype	ancestry	start	end	mean_prob	supporting_variants	annotated_variants	informative_heterozygous	derived_on_assigned_hap	derived_on_opposite_hap	concordance_fraction
+HGDP00001	hap1	Neanderthal	19479000	19513000	0.924	12	8	0	0	0	
+HGDP00001	hap1	Neanderthal	33031000	33068000	0.93403	14	1	0	0	0	
+4809 genotype_validation/chr21_segment_phase_concordance.tsv
+FILE genotype_validation/chr21_segment_phase_marker_coverage.tsv
+sample	haplotype	population	region	ancestry	start	end	marker_count	DAV_count	linkedDAV_count
+HGDP00001	hap1	Brahui	CENTRAL_SOUTH_ASIA	Neanderthal	17686000	17718000	7	6	1
+HGDP00001	hap1	Brahui	CENTRAL_SOUTH_ASIA	Neanderthal	19479000	19513000	8	5	3
+7665 genotype_validation/chr21_segment_phase_marker_coverage.tsv
+FILE genotype_validation/HGDP00765_filtered_GT.tsv
+21	5090094	C	T	0|0
+21	5090666	C	A	0|0
+21	5123919	G	A	0|0
+201577 genotype_validation/HGDP00765_filtered_GT.tsv
+FILE genotype_validation/HGDP00765_original_GT.tsv
+chr21	5031917	T	C	0|0
+chr21	5031919	TAAAA	T	0|0
+chr21	5031924	C	T	0|0
+1054083 genotype_validation/HGDP00765_original_GT.tsv

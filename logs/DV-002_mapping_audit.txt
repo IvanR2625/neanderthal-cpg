@@ -1,0 +1,6 @@
+Input /project/6033734/hominid_methyl_evolution/phase2_homo/results/genomewide_homo_CG/chr22_homo_CG_retention.tsv.gz SHA256 dd37af63ec628d653b80a8c98d177fc447f2c9fc58ac8b61e2016a108cbfd224
+{'written': 53416, 'selected': 52380, 'modern_human_retained': 46491, 'Vindija_retained': 46445, 'modern_human_disrupted': 5889, 'Vindija_disrupted': 5935, 'excluded_unresolved': 1036} unique keys 52380
+Modern unresolved 0 duplicate 0 bad key 0
+Order ['modern_human', 'Altai', 'Vindija', 'Chagyrskaya', 'Denisova'] chr22 patterns match published: True
+Genome-wide patterns 32 sum 3004026 chromosomes 22 matches chromosome sums True
+All mapping checks passed. G0 not scored.

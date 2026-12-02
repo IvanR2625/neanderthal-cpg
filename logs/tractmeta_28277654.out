@@ -1,0 +1,12 @@
+Source /project/6033734/hominid_methyl_evolution/phase2_homo/scripts/build_genomewide_phase_reconciliation.py 8aa4a68fcdc38f07ac7b7268e20369831f2bbd0faefdb7c57cc331365141bdd3
+Source /project/6033734/hominid_methyl_evolution/phase2_homo/scripts/compare_genomewide_CG_phase_consistent_controls.py 2baaaaece36079e5d7e28593b8cf7ca571b145069225c9baa0e5df3212fd51a8
+Verified rows 4808 {'INSUFFICIENT': 4277, 'REVERSE': 253, 'AGREE': 268, 'MIXED': 10} mismatches 0
+Matched tract (no sample ID) 19479000 19513000 hap1 0 0 INSUFFICIENT 
+Matched tract (no sample ID) 33031000 33068000 hap1 0 0 INSUFFICIENT 
+Matched tract (no sample ID) 33436000 33569000 hap1 7 0 REVERSE hap2
+Matched tract (no sample ID) 41783000 41901000 hap1 0 0 INSUFFICIENT 
+Matched tract (no sample ID) 42771000 42794000 hap1 0 0 INSUFFICIENT 
+Illustrative half-open tract [100,110), one-based CpG start 100 fully contained False
+Illustrative half-open tract [100,110), one-based CpG start 101 fully contained True
+Illustrative half-open tract [100,110), one-based CpG start 109 fully contained True
+Illustrative half-open tract [100,110), one-based CpG start 110 fully contained False

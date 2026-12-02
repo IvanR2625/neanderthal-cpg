@@ -1,0 +1,8 @@
+A: 52380 unique selected chr22 keys; zero missing or duplicate keys. Missing BCF positions: 0
+modern_human disrupted 5889 5889
+modern_human retained 46491 46491
+modern_human full agreement 52380 52380 transition copies 5264 5914 fraction 0.8900913087588772 soft expectation met True
+Vindija disrupted 5935 5935
+Vindija retained 46445 46445
+Vindija full agreement 52380 52380 transition copies 10630 11921 fraction 0.891703716131197 soft expectation met True
+PROVISIONAL G0 PASS

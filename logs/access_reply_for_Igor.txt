@@ -1,0 +1,12 @@
+Dear Dr. Kovalchuk,
+
+Thank you for confirming the chromosome 22 benchmark and clarifying which files to use for callability. I ran the five commands under my account on Nibi. Here is the exact output in the order you requested.
+
+rivan
+uid=3167851(rivan) gid=3167851(rivan) groups=3167851(rivan),6033734(def-vasilisa)
+rivan def-vasilisa
+lrwxrwxrwx 1 vasilisa def-vasilisa 16 Nov 15  2024 /project/def-vasilisa -> /project/6033734
+drwxr-s--- 2 vasilisa def-vasilisa 4096 Nov  3 16:40 /project/def-vasilisa/hominid_methyl_evolution
+
+Best regards,
+Ivan

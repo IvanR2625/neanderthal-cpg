@@ -1,0 +1,4 @@
+Altai ('Altai', 303508, 607016, 60, 0, 60, 0) audit {'duplicates': 0, 'out_of_order': 0, 'ref_mismatch': 0, 'complex_records': 34}
+Denisova ('Denisova', 280654, 561308, 1561, 0, 1555, 0) audit {'duplicates': 0, 'out_of_order': 0, 'ref_mismatch': 0, 'complex_records': 28}
+Vindija33.19 ('Vindija33.19', 299682, 599364, 565, 0, 565, 0) audit {'duplicates': 0, 'out_of_order': 0, 'ref_mismatch': 0, 'complex_records': 14}
+Chagyrskaya ('Chagyrskaya', 287366, 574732, 79, 0, 78, 0) audit {'duplicates': 0, 'out_of_order': 0, 'ref_mismatch': 0, 'complex_records': 14}

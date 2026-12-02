@@ -1,0 +1,3 @@
+modern_human disrupted pairs 5889 {'transition_only': 5242, 'other_only': 634, 'mixed': 13} transition-only fraction 0.8901341484122941 fraction with any transition 0.8923416539310579
+Vindija disrupted pairs 5935 {'transition_only': 5292, 'other_only': 631, 'mixed': 12} transition-only fraction 0.891659646166807 fraction with any transition 0.893681550126369
+Mixed sites reported separately. Each fraction counts a pair at most once.

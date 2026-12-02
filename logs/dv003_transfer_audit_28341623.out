@@ -1,0 +1,5 @@
+CHAIN {'unique_adjacent_pair': 52380}
+VCF Altai {'records': 104760, 'assessable': 104760, 'match': 104760, 'requested_positions': 104760, 'missing_positions': 0}
+VCF Denisova {'records': 104760, 'assessable': 104760, 'match': 104760, 'requested_positions': 104760, 'missing_positions': 0}
+VCF Vindija33.19 {'records': 104760, 'assessable': 104760, 'match': 104760, 'requested_positions': 104760, 'missing_positions': 0}
+VCF Chagyrskaya {'records': 104760, 'assessable': 104760, 'match': 104760, 'requested_positions': 104760, 'missing_positions': 0}

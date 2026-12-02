@@ -1,0 +1,25 @@
+chr1 244877 patterns match
+chr2 268047 patterns match
+chr3 202075 patterns match
+chr4 185929 patterns match
+chr5 184341 patterns match
+chr6 173851 patterns match
+chr7 168630 patterns match
+chr8 169309 patterns match
+chr9 127464 patterns match
+chr10 165476 patterns match
+chr11 149441 patterns match
+chr12 138883 patterns match
+chr13 101659 patterns match
+chr14 96359 patterns match
+chr15 91606 patterns match
+chr16 107908 patterns match
+chr17 95262 patterns match
+chr18 86151 patterns match
+chr19 61457 patterns match
+chr20 88277 patterns match
+Used shared archive copy: /project/6033734/hominid_methyl_evolution/manuscript_archive/Homo_Evolution_Manuscript_COMPACT.tar.gz phase2_homo/results/genomewide_homo_CG/chr21_homo_CG_retention.tsv.gz
+chr21 44644 patterns match
+chr22 52380 patterns match
+All 32 genome-wide counts reproduced; no G0 score.
+UCSC hg38 chr22 FASTA verified, length 50818468, compressed SHA256 05f9d97d6fbfd08a44ca45b50837ca2ae9c471f35ba79dffec04d2cb5eaaf695

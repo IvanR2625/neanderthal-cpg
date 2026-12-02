@@ -1,0 +1,17 @@
+contourpy==1.3.3+computecanada
+cycler==0.12.1+computecanada
+fonttools==4.68.0+computecanada
+kiwisolver==1.4.9+computecanada
+matplotlib==3.11.1+computecanada
+numpy==2.4.2+computecanada
+packaging==26.3+computecanada
+pandas==3.0.5+computecanada
+patsy==1.0.3+computecanada
+pillow==12.3.0+computecanada
+pyarrow @ file:///tmp/ebuser/avx512/Arrow/25.0.0/GCCcore-14.3-gentoo/arrow/python
+pyfaidx==0.9.0.4+computecanada
+pyparsing==3.3.3+computecanada
+python_dateutil==4.0.0+computecanada
+scipy==1.17.1+computecanada
+statsmodels==0.14.6+computecanada
+tzdata==2026.6+computecanada
