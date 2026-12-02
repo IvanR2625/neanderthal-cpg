@@ -1,2 +1,2 @@
-# tcga-9p21-interferon
-Does the size of a 9p21.3 deletion matter? A pan-cancer analysis of interferon-related gene expression in 8,567 human tumors.
+# neanderthal CpG
+These are the scripts and logs associated with the research conducted by Dr. Kovalchuk and I on determining the CpG and associated relations between neanderthals and other early species of humans.
